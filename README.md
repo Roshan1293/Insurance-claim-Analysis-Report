@@ -1,4 +1,4 @@
-# EIC Motor & Auto Insurance Analysis - Power BI
+# Insurance-Claim-Analysis-Report- Power BI
 
 **Tool:** Power BI, Power Query, DAX  
 **Skill:** Insurance Analytics, Financial Analysis, Data Visualization, Risk Assessment  
